@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this documentation or cite the book, please use the information below."
+title: "A Universe That Waits: Book Documentation and Resources"
+type: dataset
+authors:
+  - name: "Stardust & Space contributors"
+repository-code: "https://github.com/Stardust-and-Space/a-universe-that-waits"
+license: MIT
+date-released: 2026-12-18
+abstract: "Companion documentation for the astronomy novella A Universe That Waits by Ali Ahmad Khan, including an about page, a chapter overview, recommended books and recommended websites."
+keywords:
+  - astronomy
+  - cosmology
+  - astronomy book
+  - novella
+  - dark matter
+  - exoplanets
+  - stargazing
+preferred-citation:
+  type: book
+  title: "A Universe That Waits"
+  authors:
+    - family-names: Khan
+      given-names: Ali Ahmad
+  publisher:
+    name: "Independently published"
+  year: 2026
+  isbn: "9798247603030"
+  medium: "print"
+  pages: 99
